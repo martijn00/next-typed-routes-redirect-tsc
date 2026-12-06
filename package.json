@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "gen-routes": "node scripts/gen-routes.mjs",
+    "typegen": "next typegen",
+    "typecheck": "tsc --noEmit --incremental false --extendedDiagnostics",
+    "typecheck:explicit": "tsc -p tsconfig.explicit.json --noEmit --incremental false --extendedDiagnostics"
+  },
+  "dependencies": {
+    "next": "16.6.0-canary.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}
